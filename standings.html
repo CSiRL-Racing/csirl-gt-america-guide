@@ -1,35 +1,68 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CSiRL GT America — Standings</title>
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<div class="wrap">
-  <div class="draftbanner">Season 1 · 2027 — season starts Sun Mar 21, 2027</div>
-  <section class="panel">
-    <img src="assets/csirl-logo-color.png" alt="CSiRL" style="width:210px;max-width:70%">
-    <div><img src="assets/gt-america-wordmark.png" alt="GT America" style="width:300px;max-width:85%"></div>
-    <nav>
-      <a href="index.html">Series Page</a>
-      <a href="guide.html">Series Guide</a>
-    </nav>
-    <div class="lowerthird"><div class="in"><div class="sub">Overall — Championship Standings</div></div></div>
-    <table>
-      <thead><tr><th>Ranking</th><th>Name</th><th>Rounds</th><th>Wins</th><th>Pole</th><th>FL</th><th>CRB</th><th>Total Points</th></tr></thead>
-      <tbody>
-        <tr><td class="pos">1</td><td>Driver A — placeholder</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="pts">0</td></tr>
-        <tr><td class="pos">2</td><td>Driver B — placeholder</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="pts">0</td></tr>
-        <tr><td class="pos">3</td><td>Driver C — placeholder</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="pts">0</td></tr>
-        <tr><td class="pos">4</td><td>Driver D — placeholder</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="pts">0</td></tr>
-        <tr><td class="pos">5</td><td>Driver E — placeholder</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="pts">0</td></tr>
-      </tbody>
-    </table>
-    <p class="tag">Season starts Sun Mar 21, 2027 — standings populate after Round 1.</p>
-  </section>
-  <div class="foot">CSiRL GT America — broadcast build</div>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CSiRL GT America — Standings</title><style>
+*{box-sizing:border-box}body{margin:0;background:#060d1a;color:#e8f0fa;font-family:Arial,Helvetica,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:18px 14px 40px}
+.hero{background:linear-gradient(135deg,#0a1e3f,#123a75);border:1px solid #1e4a8a;border-radius:16px;padding:22px;text-align:center}
+.hero img.logo{width:200px;max-width:60%}.hero img.word{width:320px;max-width:85%;display:block;margin:6px auto}
+h1{margin:8px 0 2px;font-size:34px;letter-spacing:2px;text-transform:uppercase}h1 span{color:#ccff00}
+.sub{color:#b9cbe2;font-size:16px}.next{margin-top:12px;background:#ccff00;color:#0a1e3f;font-weight:700;border-radius:999px;display:inline-block;padding:7px 16px}
+nav{text-align:center;margin:16px 0}nav a{color:#ccff00;margin:0 10px;font-weight:700;text-decoration:none}
+h2{text-transform:uppercase;letter-spacing:1.5px;margin:26px 0 10px}h2 span{color:#ccff00}
+.tblwrap{overflow-x:auto;border:1px solid #1e4a8a;border-radius:12px}table{width:100%;border-collapse:collapse;min-width:640px;background:#0a1830}
+th{background:#123a75;color:#fff;text-align:left;padding:10px;font-size:13px;text-transform:uppercase;letter-spacing:1px}
+td{padding:9px 10px;border-top:1px solid #16305a;font-size:15px}td.pos,td.pts{font-weight:800;color:#ccff00}.num{color:#7fb2e5;font-weight:700}.team{color:#b9cbe2}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.card{background:#0a1830;border:1px solid #1e4a8a;border-radius:12px;padding:14px}.card b{color:#ccff00}
+.foot{text-align:center;color:#8fa8c4;margin-top:28px;font-size:13px}a{color:#ccff00}
+@media(max-width:680px){h1{font-size:26px}table{min-width:0}td{font-size:12px;padding:7px 5px}th{font-size:10px;padding:7px 5px}.team,th:nth-child(3){display:none}}
+</style></head><body><div class="wrap">
+<div class="hero"><img class="logo" src="assets/csirl-logo-color.png" alt="CSiRL"><img class="word" src="assets/gt-america-wordmark.png" alt="GT America">
+<h1>Championship <span>Standings</span></h1><div class="sub">Season 1 · 2027 · 24 drivers · 5 teams · Select Sundays on the exact real SRO GT America schedule</div>
+<div class="next">Warm-up #1 — Sun Jan 10 · Daytona · Lobby 7:00 PM ET</div></div>
+<nav><a href="guide.html">Series Guide</a><a href="https://csirl-racing.github.io/csirl-sporting-code/">Sporting Code</a><a href="https://csirl-racing.github.io/csirl-standings/">Tuesday Standings</a></nav>
+<h2>Drivers' <span>Championship</span></h2>
+<div class="tblwrap"><table><thead><tr><th>Ranking</th><th>Name</th><th>Team</th><th>Rounds</th><th>Wins</th><th>Pole</th><th>FL</th><th>CRB</th><th>Total Points</th></tr></thead><tbody>
+<tr><td class="pos">—</td><td><span class="num">#58</span> Jesse Pendergrass</td><td class="team">Overtime Racing</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="pts">0</td></tr>
+<tr><td class="pos">—</td><td><span class="num">#33</span> Matt Rutter</td><td class="team">Overtime Racing</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="pts">0</td></tr>
+<tr><td class="pos">—</td><td><span class="num">#343</span> Mike Fagone</td><td class="team">Sin City Racing</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="pts">0</td></tr>
+<tr><td class="pos">—</td><td><span class="num">#84</span> Dave Sciarretta</td><td class="team">Sin City Racing</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="pts">0</td></tr>
+<tr><td class="pos">—</td><td><span class="num">#7</span> Chris Speer</td><td class="team">—</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="pts">0</td></tr>
+<tr><td class="pos">—</td><td><span class="num">#42</span> Clifford Beckham</td><td class="team">Sin City Racing</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="pts">0</td></tr>
+<tr><td class="pos">—</td><td><span class="num">#49</span> Laurent Boisson</td><td class="team">Sin City Racing</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="pts">0</td></tr>
+<tr><td class="pos">—</td><td><span class="num">#40</span> Angelo Ramorellos</td><td class="team">—</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="pts">0</td></tr>
+<tr><td class="pos">—</td><td><span class="num">#423</span> bjmelton</td><td class="team">—</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="pts">0</td></tr>
+<tr><td class="pos">—</td><td><span class="num">#30</span> Jeff Grandpa Sanders</td><td class="team">—</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="pts">0</td></tr>
+<tr><td class="pos">—</td><td><span class="num">#3</span> Anthony Barranco</td><td class="team">TDM Competition</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="pts">0</td></tr>
+<tr><td class="pos">—</td><td><span class="num">#25</span> Nathanial Betley</td><td class="team">—</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="pts">0</td></tr>
+<tr><td class="pos">—</td><td><span class="num">#99</span> Nathan Betley</td><td class="team">—</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="pts">0</td></tr>
+<tr><td class="pos">—</td><td><span class="num">#111</span> Dario Sartori</td><td class="team">—</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="pts">0</td></tr>
+<tr><td class="pos">—</td><td><span class="num">#88</span> Tom Wood Jr</td><td class="team">HW Racing</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="pts">0</td></tr>
+<tr><td class="pos">—</td><td><span class="num">#66</span> Leonardo Santos10</td><td class="team">—</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="pts">0</td></tr>
+<tr><td class="pos">—</td><td><span class="num">#317</span> Joshua Merberg</td><td class="team">TDM Competition</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="pts">0</td></tr>
+<tr><td class="pos">—</td><td><span class="num">#29</span> Scott Joines</td><td class="team">—</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="pts">0</td></tr>
+<tr><td class="pos">—</td><td><span class="num">#114</span> Romano Utaruster</td><td class="team">—</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="pts">0</td></tr>
+<tr><td class="pos">—</td><td><span class="num">#96</span> Chase Buchholz</td><td class="team">—</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="pts">0</td></tr>
+<tr><td class="pos">—</td><td><span class="num">#322</span> Jeremiah Johnson7</td><td class="team">Coal Country iRacing</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="pts">0</td></tr>
+<tr><td class="pos">—</td><td><span class="num">#83</span> Brandan Kluge</td><td class="team">HW Racing</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="pts">0</td></tr>
+<tr><td class="pos">—</td><td><span class="num">#20</span> Phil Henderson</td><td class="team">TDM Competition</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="pts">0</td></tr>
+<tr><td class="pos">—</td><td><span class="num">#64</span> James Barrington4</td><td class="team">—</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="pts">0</td></tr>
+</tbody></table></div>
+<p class="sub">Pre-season: every driver starts on 0. Standings update after every round, scored under the CSiRL Points System — everyone who races scores, one drop round.</p>
+<h2>Teams' <span>Championship</span></h2>
+<div class="cards">
+<div class="card"><b>Sin City Racing</b><br>#343 Fagone · #84 Sciarretta<br>#42 Beckham · #49 Boisson<br><b>0 pts</b></div>
+<div class="card"><b>Overtime Racing</b><br>#58 Pendergrass · #33 Rutter<br><b>0 pts</b></div>
+<div class="card"><b>TDM Competition</b><br>#3 Barranco · #317 Merberg<br>#20 Henderson<br><b>0 pts</b></div>
+<div class="card"><b>Coal Country iRacing</b><br>#322 Jeremiah Johnson<br><b>0 pts</b></div>
+<div class="card"><b>HW Racing</b><br>#88 Wood Jr · #83 Kluge<br><b>0 pts</b></div>
+<div class="card"><b>Still need a team</b><br>12 of 24 drivers<br>Rosters lock at Round 1<br><b>$100 prize</b> to the winning team</div>
 </div>
-</body>
-</html>
+<h2>2027 <span>Calendar</span></h2>
+<div class="cards">
+<div class="card"><b>Warm-ups</b><br>Jan 10 Daytona<br>Feb 21 TBA</div>
+<div class="card"><b>Rounds 1–3</b><br>Mar 21 Sonoma<br>Apr 25 COTA<br>May 9 Watkins Glen</div>
+<div class="card"><b>Rounds 4–5</b><br>Jun 6 Road Atlanta<br>Aug 15 Road America</div>
+<div class="card"><b>Rounds 6–7</b><br>Aug 29 Barber<br>Sep 19 Indianapolis 🏆</div>
+</div>
+<p class="sub">One lobby 7:00 PM ET · qualifying ~8:00 · one 60-minute race · open setups · one GT3 car all season (current 12-car GT3 class only).</p>
+<div class="foot">CSiRL GT America · League ID 11685 · Where this page and the Sporting Code disagree, the Code governs.</div>
+</div></body></html>
