@@ -2,278 +2,53 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CSiRL GT America — Series Guide (Annex) — v3.1</title>
-<meta name="description" content="The CSiRL GT America Series Guide: select-Sunday GT3 format, Season 1 calendar, one-car rule, Teams' Championship and trophies. Annex to the league-wide CSiRL Sporting Code.">
-<style>
-
-:root{
-  --bg:#000d1d; --navy:#00142a; --panel:#0a2440; --panel2:#0d2a4a;
-  --line:#123a5f; --blue:#00539B; --acid:#ccff00; --red:#e60012;
-  --ink:#eef3f8; --muted:#9db8d2; --steel:#7d94ad; --teal:#2ea18d;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:linear-gradient(160deg,var(--navy) 0%,var(--bg) 55%);color:var(--ink);
-  font-family:'Barlow Condensed',Arial,sans-serif;font-weight:600;font-size:19px;line-height:1.45;overflow-x:hidden}
-a{color:var(--acid);text-decoration:none}
-a:hover{text-decoration:underline}
-::selection{background:var(--acid);color:var(--navy)}
-
-/* ---------- header ---------- */
-.slashbar{height:14px;background:linear-gradient(90deg,var(--blue) 0 18%,var(--acid) 18% 46%,transparent 46%)}
-header.hero{max-width:1440px;margin:0 auto;padding:34px 28px 8px;position:relative}
-.kicker{font-size:15px;letter-spacing:.42em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
-.hero-top{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;flex-wrap:wrap}
-.logo{width:300px;max-width:70vw;display:block}
-.draftchip{background:var(--acid);color:var(--navy);font-family:'Anton',sans-serif;font-size:20px;
-  letter-spacing:.1em;padding:10px 22px 8px;transform:skewX(-12deg);white-space:nowrap;margin-top:6px}
-.draftchip span{display:inline-block;transform:skewX(12deg)}
-h1{font-family:'Anton',sans-serif;font-size:clamp(52px,8vw,104px);line-height:1;letter-spacing:.03em;
-  text-transform:uppercase;margin-top:22px}
-h1 em{font-style:normal;color:var(--acid)}
-.hero-sub{font-family:'Anton',sans-serif;font-size:clamp(22px,3.4vw,36px);letter-spacing:.08em;
-  text-transform:uppercase;color:var(--muted);margin-top:8px}
-.hero-sub em{font-style:normal;color:var(--ink)}
-.hero-meta{margin-top:16px;color:var(--muted);font-size:18px;letter-spacing:.04em;max-width:980px}
-.hero-meta b{color:var(--ink)}
-.quick{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 6px}
-.quick a{background:var(--panel);border:1px solid var(--line);border-bottom:4px solid var(--blue);
-  color:var(--ink);font-weight:700;font-size:18px;letter-spacing:.08em;text-transform:uppercase;
-  padding:10px 18px 8px;transform:skewX(-10deg)}
-.quick a span{display:inline-block;transform:skewX(10deg)}
-.quick a:hover{border-bottom-color:var(--acid);text-decoration:none}
-.quick a.hot{background:var(--acid);color:var(--navy);border-color:var(--acid)}
-
-/* ---------- toolbar ---------- */
-.toolbar{position:sticky;top:0;z-index:50;background:rgba(0,13,29,.94);border-bottom:1px solid var(--line);
-  backdrop-filter:blur(4px)}
-.toolbar-in{max-width:1440px;margin:0 auto;padding:10px 28px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
-.searchwrap{flex:1 1 280px;display:flex;align-items:center;gap:10px;background:var(--panel);
-  border:1px solid var(--line);padding:8px 14px}
-.searchwrap label{font-family:'Anton',sans-serif;letter-spacing:.12em;color:var(--acid);font-size:16px}
-#search{flex:1;background:transparent;border:none;outline:none;color:var(--ink);
-  font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:19px;min-width:0}
-#search::placeholder{color:var(--steel)}
-#searchCount{color:var(--muted);font-size:16px;white-space:nowrap}
-.tbtn{background:var(--panel);border:1px solid var(--line);color:var(--ink);cursor:pointer;
-  font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:17px;letter-spacing:.08em;
-  text-transform:uppercase;padding:9px 16px 7px}
-.tbtn:hover{border-color:var(--acid);color:var(--acid)}
-
-/* ---------- layout ---------- */
-.layout{max-width:1440px;margin:0 auto;padding:26px 28px 60px;display:grid;
-  grid-template-columns:300px minmax(0,1fr);gap:36px;align-items:start}
-.layout>main,.layout>nav{min-width:0}
-article.code,.tool{min-width:0}
-nav.toc{position:sticky;top:74px;background:rgba(10,36,64,.55);border:1px solid var(--line);padding:20px 20px 14px}
-nav.toc h2{font-family:'Anton',sans-serif;font-size:22px;letter-spacing:.14em;text-transform:uppercase;
-  color:var(--acid);margin-bottom:12px}
-nav.toc ol{list-style:none}
-nav.toc li{margin-bottom:2px}
-nav.toc a{display:block;color:var(--muted);font-size:18px;font-weight:700;letter-spacing:.03em;
-  padding:6px 10px;border-left:4px solid transparent;line-height:1.25}
-nav.toc a .n{color:var(--steel);font-family:'Anton',sans-serif;font-size:15px;margin-right:8px}
-nav.toc a:hover{color:var(--ink);text-decoration:none}
-nav.toc a.active{color:var(--ink);border-left-color:var(--acid);background:var(--panel2)}
-nav.toc a.dim{opacity:.3}
-.toc-note{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);color:var(--steel);font-size:16px;line-height:1.35}
-
-/* ---------- articles ---------- */
-article.code{background:rgba(10,36,64,.45);border:1px solid var(--line);margin-bottom:26px;scroll-margin-top:84px}
-.art-head{width:100%;display:flex;align-items:center;gap:18px;background:none;border:none;cursor:pointer;
-  text-align:left;padding:22px 28px 18px;color:var(--ink);font-family:inherit}
-.art-num{font-family:'Anton',sans-serif;font-size:44px;color:var(--acid);line-height:1;min-width:64px}
-.art-title{font-family:'Anton',sans-serif;font-size:clamp(26px,3.6vw,40px);letter-spacing:.04em;
-  text-transform:uppercase;line-height:1.05;flex:1}
-.art-chev{font-family:'Anton',sans-serif;font-size:26px;color:var(--steel);transition:transform .2s}
-article.code.closed .art-chev{transform:rotate(-90deg)}
-article.code.closed .art-body{display:none}
-.art-body{padding:2px 28px 26px;border-top:1px solid var(--line)}
-.art-body h3{font-family:'Anton',sans-serif;font-size:24px;letter-spacing:.06em;text-transform:uppercase;
-  margin:26px 0 8px;color:var(--ink)}
-.art-body h3 .sn{color:var(--acid);margin-right:10px}
-.art-body p{margin:8px 0;max-width:92ch}
-.art-body ul,.art-body ol{margin:8px 0 8px 24px;max-width:92ch}
-.art-body li{margin:4px 0}
-.art-body b,.art-body strong{color:#fff}
-.rule{border-left:6px solid var(--acid);background:var(--panel2);padding:14px 18px;margin:16px 0;max-width:92ch}
-.rule.red{border-left-color:var(--red)}
-.rule.blue{border-left-color:var(--blue)}
-.rule .rt{font-family:'Anton',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--acid);
-  font-size:16px;display:block;margin-bottom:4px}
-.rule.red .rt{color:#ff5b66}
-.tblwrap{overflow-x:auto;margin:14px 0;max-width:100%}
-table{border-collapse:collapse;width:100%;min-width:520px}
-th{font-family:'Anton',sans-serif;font-weight:400;letter-spacing:.1em;text-transform:uppercase;font-size:16px;
-  text-align:left;color:var(--navy);background:var(--acid);padding:9px 14px 7px}
-td{background:var(--panel);border:1px solid var(--line);padding:9px 14px;vertical-align:top}
-tr td:first-child{font-weight:700;color:#fff}
-.tier-warn{color:var(--muted)} .tier-minor{color:var(--teal)} .tier-major{color:#ffb02e} .tier-severe{color:#ff5b66}
-mark{background:var(--acid);color:var(--navy);padding:0 2px}
-.noresult{display:none;border:1px dashed var(--line);padding:22px;text-align:center;color:var(--muted);
-  font-size:20px;margin-bottom:26px}
-
-/* ---------- tools ---------- */
-.tools{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-bottom:26px}
-.tool{background:rgba(10,36,64,.45);border:1px solid var(--line);padding:22px 26px 24px;scroll-margin-top:84px}
-.tool h2{font-family:'Anton',sans-serif;font-size:30px;letter-spacing:.05em;text-transform:uppercase}
-.tool h2 em{font-style:normal;color:var(--acid)}
-.tool .sub{color:var(--muted);margin:6px 0 16px}
-.tool label{display:block;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:15px;
-  color:var(--muted);margin:14px 0 6px}
-.tool select,.tool input[type=number]{width:100%;background:var(--panel);border:1px solid var(--line);
-  color:var(--ink);font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:20px;padding:10px 14px;outline:none}
-.tool select:focus,.tool input:focus{border-color:var(--acid)}
-.lookup-out{margin-top:18px;background:var(--panel2);border-left:6px solid var(--acid);padding:16px 18px}
-.lookup-out .big{font-family:'Anton',sans-serif;font-size:34px;letter-spacing:.04em;text-transform:uppercase;line-height:1.1}
-.lookup-out .pts{font-family:'Anton',sans-serif;font-size:22px;color:var(--acid);letter-spacing:.08em;margin:4px 0}
-.lookup-out p{margin:6px 0}
-.calc-out{margin-top:18px}
-.calc-out table{min-width:0}
-.calc-note{color:var(--muted);font-size:17px;margin-top:10px}
-
-/* ---------- footer ---------- */
-footer{border-top:1px solid var(--line);max-width:1440px;margin:0 auto;padding:26px 28px 44px;color:var(--muted)}
-footer .fbig{font-family:'Anton',sans-serif;font-size:26px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
-footer .fbig em{font-style:normal;color:var(--acid)}
-
-/* ---------- responsive ---------- */
-@media (max-width:1020px){
-  .layout{grid-template-columns:1fr;gap:22px}
-  nav.toc{position:static}
-  nav.toc ol{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
-  .tools{grid-template-columns:1fr}
-}
-@media (max-width:560px){
-  body{font-size:18px}
-  header.hero,.toolbar-in,.layout,footer{padding-left:16px;padding-right:16px}
-  nav.toc ol{grid-template-columns:1fr}
-  .art-head{padding:18px 18px 14px;gap:12px}
-  .art-num{font-size:34px;min-width:46px}
-  .art-body{padding:2px 18px 20px}
-  .tool{padding:18px}
-  table{min-width:460px}
-  .calc-out table{min-width:0}
-  .draftchip{font-size:17px}
-}
-
-/* ---------- print ---------- */
-@media print{
-  body{background:#fff;color:#111;font-size:12pt}
-  .toolbar,nav.toc,.quick,.draftchip,.art-chev,.tools .sub{display:none!important}
-  .layout{display:block;padding:0}
-  article.code,.tool{border:1px solid #999;background:#fff;break-inside:avoid-page}
-  article.code.closed .art-body{display:block}
-  h1,.art-title,.art-body h3,.tool h2{color:#111}
-  h1 em,.art-num,.tool h2 em{color:#00539B}
-  .hero-sub,.hero-meta,.kicker{color:#444}
-  td{background:#fff;border-color:#bbb;color:#111}
-  th{background:#ddd;color:#111}
-  .rule,.lookup-out{background:#f2f2f2}
-  a{color:#00539B}
-}
-
-/* ---------- guide additions (same shell) ---------- */
-.art-body h2{font-family:'Anton',sans-serif;font-size:30px;letter-spacing:.05em;text-transform:uppercase;margin:26px 0 8px;color:var(--ink)}
-.art-body blockquote{border-left:6px solid var(--acid);background:var(--panel2);padding:14px 18px;margin:16px 0;max-width:92ch}
-.heroimg{width:100%;max-height:420px;object-fit:cover;display:block;border:1px solid var(--line);margin:14px 0}
-.artimg{width:100%;max-height:360px;object-fit:cover;display:block;border:1px solid var(--line);margin:14px 0}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}
-.box{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--blue);padding:16px 18px}
-.box.red{border-top-color:var(--red)}
-.box h3{margin-top:0}
-.tag{display:inline-block;background:var(--blue);color:#fff;font-family:'Anton',sans-serif;font-size:14px;letter-spacing:.12em;text-transform:uppercase;padding:3px 10px 2px;margin-bottom:8px}
-.tag.green{background:var(--teal);color:var(--navy)}
-td .tag{margin-bottom:0}
-tr.off td{color:var(--steel)}
-.small{color:var(--muted);font-size:16px}
-.qrimg{width:150px;height:150px;background:#fff;padding:8px}
-.seriesmark{width:340px;max-width:80vw;display:block;margin-top:14px}
-@media (max-width:700px){.grid2{grid-template-columns:1fr}}
-@media print{.heroimg,.artimg{max-height:none}}
-</style>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="slashbar"></div>
-<header class="hero">
-  <div class="hero-top">
-    <div>
-      <div class="kicker">Championship Sportscar iRacing League</div>
-      <img class="logo" src="assets/csirl-logo-color.png" alt="CSiRL">
-    </div>
-    <div class="draftchip"><span>v3.1 · Dec 24, 2026</span></div>
-  </div>
-  <h1>GT America <em>Series Guide</em></h1>
-  <div class="hero-sub">Select Sundays · <em>SRO-style GT3</em></div>
-  <p class="hero-meta"><img class="seriesmark" src="assets/gt-america-wordmark.png" alt="GT America">
- <b>One league. One code.</b> This guide is the <b>series annex</b> — GT America's format, calendar, cars, teams and trophies.
- Everything else — conduct, stewarding, penalty points, protests, eligibility — is governed by the one league-wide
- <b>CSiRL Sporting Code</b>: <a href="https://csirl-racing.github.io/csirl-sporting-code/">csirl-racing.github.io/csirl-sporting-code</a>.
- <b>Where this guide and the Code disagree, the Code governs.</b> The Code also lives permanently in the locked
- <b>#sporting-code</b> channel in Discord.<br>
- <b>How this series was built:</b> CSiRL GT America mimics the real GT America powered by AWS series (SRO America) as closely
- as iRacing allows. The CSiRL version runs the <b>SRO3 (GT3) class only</b> — real GT America fields SRO3, GT2 and GT4 car
- classes together. Where a real SRO rule cannot apply literally in iRacing, the adaptation is stated openly in the section itself.<br>
- <b>How to use this guide:</b> by entering a CSiRL GT America lobby you agree to race under the CSiRL Sporting Code and this
- annex. If anything here conflicts with the iRacing Sporting Code, the stricter standard applies in CSiRL lobbies.
- <b>New driver?</b> Read Sections 2, 3 and 10, then check your dates in Section 4.
- <b>Chasing points?</b> Sections 6 and 7 are the whole system.
- <b>Involved in an incident?</b> The Sporting Code sets the limits, the standard and the 24-hour ticketing window — Articles 6, 7 and 9.<br>
- Championship Sportscar iRacing League (CSiRL) — iRacing League ID 11685 · Admins: Mike Fagone, Dave Sciarretta &amp; Ivan Duarte ·
- Stewards: Mike Fagone, Dave Sciarretta, Ivan Duarte &amp; Kevin Annis · Discord: discord.gg/d52ma2HQVB.</p>
-  <div class="quick">
-    <a href="#sec-4" class="hot"><span>Season 1 calendar</span></a>
-    <a href="#sec-3"><span>Race night — one lobby</span></a>
-    <a href="#sec-10"><span>How to join</span></a>
-    <a href="https://csirl-racing.github.io/csirl-sporting-code/"><span>The Sporting Code</span></a>
-  </div>
-</header>
-
-<div class="toolbar">
-  <div class="toolbar-in">
-    <div class="searchwrap">
-      <label for="search">Search</label>
-      <input id="search" type="search" placeholder="Try “one-car”, “drop round”, “Sonoma”…" autocomplete="off">
-      <span id="searchCount"></span>
-    </div>
-    <button class="tbtn" id="expandAll" type="button">Expand all</button>
-    <button class="tbtn" id="collapseAll" type="button">Collapse all</button>
-  </div>
-</div>
-
-<div class="layout">
-  <nav class="toc" aria-label="Table of contents">
-    <h2>Contents</h2>
-    <ol id="tocList">
-      <li><a href="#sec-1"><span class="n">1</span>The series at a glance</a></li>
-      <li><a href="#sec-2"><span class="n">2</span>Format</a></li>
-      <li><a href="#sec-3"><span class="n">3</span>Race night — one lobby</a></li>
-      <li><a href="#sec-4"><span class="n">4</span>Calendar — Season 1 (2027)</a></li>
-      <li><a href="#sec-5"><span class="n">5</span>Cars, the one-car rule &amp; setups</a></li>
-      <li><a href="#sec-6"><span class="n">6</span>Points</a></li>
-      <li><a href="#sec-7"><span class="n">7</span>Championships &amp; class lock</a></li>
-      <li><a href="#sec-8"><span class="n">8</span>Teams' Championship</a></li>
-      <li><a href="#sec-9"><span class="n">9</span>Trophies &amp; awards</a></li>
-      <li><a href="#sec-10"><span class="n">10</span>Registration, how to join &amp; the entry list</a></li>
-      <li><a href="#sec-code"><span class="n">★</span>The Sporting Code Governs</a></li>
-    </ol>
-    <p class="toc-note">Race night? Section 3 is the timetable, Section 4 the dates. Chasing points? Sections 6 and 7 are the whole system. Rules questions live in the Sporting Code.</p>
-  </nav>
-
-  <main id="main">
-    <div class="noresult" id="noResult">Nothing in this guide matches that search. Clear the search to see the full guide.</div>
-
-    <article class="code" id="sec-1">
-      <button class="art-head" type="button" aria-expanded="true">
-        <span class="art-num">1</span><span class="art-title">The series at a glance</span><span class="art-chev">▾</span>
-      </button>
-      <div class="art-body">
+<div class="wrap">
+  <div class="draftbanner">SERIES GUIDE (ANNEX) — v3.1 · DEC 24, 2026 · THE SPORTING CODE GOVERNS</div>
+  <section class="panel">
+    <img src="assets/csirl-logo-color.png" alt="CSiRL" style="width:210px;max-width:70%">
+    <div><img src="assets/gt-america-wordmark.png" alt="GT America" style="width:300px;max-width:85%"></div>
+    <nav>
+      <a href="index.html">Series Page</a>
+      <a href="standings.html">Standings</a>
+    </nav>
+  </section>
+  <section class="panel docbody">
+<h1>CSiRL GT America — Series Guide</h1>
+<p><strong>Championship Sportscar iRacing League (CSiRL) — iRacing League ID 11685</strong>
+<strong>Admins: Mike Fagone, Dave Sciarretta &amp; Ivan Duarte | Stewards: Mike Fagone, Dave Sciarretta, Ivan Duarte &amp; Kevin Annis</strong>
+<strong>Discord: discord.gg/d52ma2HQVB</strong></p>
+<blockquote>
+<p><strong>One league. One code.</strong> This guide is the <strong>series annex</strong> — GT America's format, calendar, cars, teams and trophies. Everything else — conduct, stewarding, penalty points, protests, eligibility — is governed by the one league-wide <strong>CSiRL Sporting Code</strong>: <a href="https://csirl-racing.github.io/csirl-sporting-code/">csirl-racing.github.io/csirl-sporting-code</a>. Where this guide and the Code disagree, <strong>the Code governs</strong>. The Code also lives permanently in the locked <strong>#sporting-code</strong> channel in Discord.</p>
+<p><strong>How this series was built:</strong> CSiRL GT America mimics the real GT America powered by AWS series (SRO America) as closely as iRacing allows. The CSiRL version runs the <strong>SRO3 (GT3) class only</strong> — real GT America fields SRO3, GT2 and GT4 car classes together. Where a real SRO rule cannot apply literally in iRacing, the adaptation is stated openly in the section itself.</p>
+</blockquote>
+<h2>How to use this guide</h2>
+<p>By entering a CSiRL GT America lobby you agree to race under the CSiRL Sporting Code and this annex. If anything here conflicts with the iRacing Sporting Code, the stricter standard applies in CSiRL lobbies.</p>
+<p><strong>New driver?</strong> Read Part 1, Sections 2, 3 and 10, then check your dates in Section 4.
+<strong>Chasing points?</strong> Sections 6 and 7 are the whole system.
+<strong>Involved in an incident?</strong> The Sporting Code sets the limits, the standard and the 24-hour ticketing window — Articles 6, 7 and 9.</p>
+<h2>Contents</h2>
+<p><strong>Series Guide</strong>
+1. The series at a glance
+2. Format
+3. Race night — one lobby
+4. Calendar — Season 1 (2027)
+5. Cars, the one-car rule &amp; setups
+6. Points
+7. Championships &amp; class lock
+8. Teams' Championship
+9. Trophies &amp; awards
+10. Registration, how to join &amp; the entry list</p>
+<p><strong>The Sporting Code</strong> — one league-wide rulebook: <a href="https://csirl-racing.github.io/csirl-sporting-code/">csirl-racing.github.io/csirl-sporting-code</a></p>
+<hr />
+<h1>SERIES GUIDE — ANNEX TO THE CSiRL SPORTING CODE</h1>
+<h2>1. The series at a glance</h2>
 <p>CSiRL GT America is CSiRL's SRO-style GT3 championship: solo GT3 sprint racing in iRacing, modelled on the real GT America powered by AWS series — SRO's single-driver GT3 sprint championship. (Switched from GT4 to GT3 on Nov 26, 2026, because CSiRL's Tuesday series already runs GT4 cars.) It is an <strong>annual</strong> series — every season follows that year's real SRO America calendar, run on <strong>select Sunday nights on the exact real SRO GT America schedule</strong> — the same weekends as the real series. It is <strong>not an every-Sunday series</strong>: there are seven rounds across the season, on the Sundays listed in Section 4.</p>
-<div class="tblwrap"><table>
+<table>
 <thead>
 <tr>
 <th>Item</th>
@@ -291,7 +66,7 @@ tr.off td{color:var(--steel)}
 </tr>
 <tr>
 <td>Cars</td>
-<td>The 12 cars in iRacing's current GT3 class (SRO3 only; legacy GT3 cars are not eligible) — pick <strong>one</strong> for the whole season (Section 5)</td>
+<td>All GT3 cars available in iRacing (the SRO3 class) — pick <strong>one</strong> for the whole season (Section 5)</td>
 </tr>
 <tr>
 <td>Drivers</td>
@@ -318,29 +93,15 @@ tr.off td{color:var(--steel)}
 <td>Managed by CSiRL from official iRacing results — standings are published by the league</td>
 </tr>
 </tbody>
-</table></div>
-      </div>
-    </article>
-
-    <article class="code" id="sec-2">
-      <button class="art-head" type="button" aria-expanded="true">
-        <span class="art-num">2</span><span class="art-title">Format</span><span class="art-chev">▾</span>
-      </button>
-      <div class="art-body">
+</table>
+<h2>2. Format</h2>
 <p>2.1 One round = one race. There is no doubleheader and no second race per round — the real series runs a pair of sprint races per weekend; CSiRL runs <strong>one 60-minute race per round</strong>, on a select Sunday night.</p>
 <p>2.2 Every race is <strong>60 minutes, timed</strong> — not a lap count.</p>
 <p>2.3 Racing is <strong>solo</strong> — one driver per car, exactly as in real GT America, which is a single-driver series. There are no driver swaps and no minimum drive times in this series. Drivers may band together into teams for the Teams' Championship (Section 8), but every team member races their own car — there is no car sharing.</p>
 <p>2.4 The championships are decided over the <strong>7 rounds</strong>, with each driver's <strong>worst round dropped</strong> under the CSiRL Points System championship rule (Section 6.4). The two pre-season exhibition warm-ups (Section 4) score no points.</p>
-      </div>
-    </article>
-
-    <article class="code" id="sec-3">
-      <button class="art-head" type="button" aria-expanded="true">
-        <span class="art-num">3</span><span class="art-title">Race night — one lobby</span><span class="art-chev">▾</span>
-      </button>
-      <div class="art-body">
+<h2>3. Race night — one lobby</h2>
 <p>Every round runs to the same Sunday-night timetable (all times Eastern). The whole night runs in <strong>one lobby</strong> — a single league session that opens at 7:00 PM ET and carries practice, qualifying and the race in sequence. Real GT America weekends carry a Bronze test session plus two 30-minute practice sessions before qualifying; CSiRL's 60-minute practice at the start of the session is the combined equivalent.</p>
-<div class="tblwrap"><table>
+<table>
 <thead>
 <tr>
 <th>Phase</th>
@@ -360,29 +121,22 @@ tr.off td{color:var(--steel)}
 <td>Qualifying</td>
 <td>~8:00 PM</td>
 <td>15 min</td>
-<td><strong>Open qualifying</strong> — all cars on track together. Fastest lap sets the grid (Sporting Code Article 5).</td>
+<td><strong>Open qualifying</strong> — all cars on track together. Fastest lap sets the grid (Section 15).</td>
 </tr>
 <tr>
 <td>Race</td>
 <td>~8:20 PM</td>
 <td>60 min</td>
-<td>Single timed race, rolling start (Sporting Code Article 5). Night ends ~9:20 PM.</td>
+<td>Single timed race, rolling start (Section 17). Night ends ~9:20 PM.</td>
 </tr>
 </tbody>
-</table></div>
+</table>
 <p>3.1 <strong>Practice is optional; the session is not.</strong> The session opens at 7:00 PM for practice. A driver who skips practice entirely has a normal race night: join the session before qualifying and race.</p>
 <p>3.2 The session is named unmistakably in iRacing and in the Discord entry-list post — "RACE SESSION — JOIN THIS ONE." There is only one session to join, and everything counts in it, in sequence.</p>
 <p>3.3 Be in the session before qualifying starts. A driver who misses qualifying may start from the back of the grid at the Race Director's discretion, if they join before the session advances to the race.</p>
-      </div>
-    </article>
-
-    <article class="code" id="sec-4">
-      <button class="art-head" type="button" aria-expanded="true">
-        <span class="art-num">4</span><span class="art-title">Calendar — Season 1 (2027)</span><span class="art-chev">▾</span>
-      </button>
-      <div class="art-body">
+<h2>4. Calendar — Season 1 (2027)</h2>
 <p>CSiRL GT America runs on the <strong>exact real SRO GT America schedule</strong>: seven rounds on <strong>select Sundays</strong> — this is <strong>not an every-Sunday series</strong>. Two exhibition warm-ups run before the season; they score no points and lock nothing.</p>
-<div class="tblwrap"><table>
+<table>
 <thead>
 <tr>
 <th>Event</th>
@@ -457,25 +211,18 @@ tr.off td{color:var(--steel)}
 <td>Season finale</td>
 </tr>
 </tbody>
-</table></div>
+</table>
 <p>4.1 Future seasons follow the same rule: the calendar is built from that year's real SRO America calendar, one CSiRL round per real round, on the <strong>Sunday of the real SRO weekend</strong>, using the iRacing configuration that matches the layout SRO runs.</p>
 <p>4.2 Own the car and the track for the round before lobby time. Content requirements for each round are confirmed in the entry-list post for that round.</p>
-      </div>
-    </article>
-
-    <article class="code" id="sec-5">
-      <button class="art-head" type="button" aria-expanded="true">
-        <span class="art-num">5</span><span class="art-title">Cars, the one-car rule &amp; setups</span><span class="art-chev">▾</span>
-      </button>
-      <div class="art-body">
+<h2>5. Cars, the one-car rule &amp; setups</h2>
 <h3>5.1 Car pool</h3>
 <p>The car pool is the <strong>12 cars in iRacing's current GT3 class</strong> — in real-series terms, the <strong>SRO3 class only</strong>: Acura NSX GT3 Evo 22, Aston Martin Vantage GT3 Evo, Audi R8 LMS Evo II, BMW M4 GT3 Evo, Chevrolet Corvette Z06 GT3.R, Ferrari 296 GT3, Ford Mustang GT3, Lamborghini Huracán GT3 Evo, Lamborghini Temerario GT3, McLaren 720S GT3 Evo, Mercedes-AMG GT3 2020, and Porsche 911 GT3 R (992). <strong>Legacy GT3 cars are not eligible</strong> (Ferrari 488, Ford GT GT3, older Audi R8 LMS, BMW Z4, McLaren MP4-12C, pre-992 Porsche) — they sit outside iRacing's current GT3 BoP. Real GT America also fields GT2 and GT4 car classes in the same field; CSiRL does not — every car on a CSiRL GT America grid is a current GT3. Every car in the pool is eligible for the whole season, subject to the one-car rule below.</p>
 <h3>5.2 The one-car rule</h3>
 <p><strong>Pick exactly one GT3 car for the whole season and race it at every round you enter.</strong></p>
 <ul>
-<li>Test the cars first — the warm-ups are for that. You declare your one car to the admins <strong>before Round 1</strong> (or before your first round if you join mid-season); it is not picked on the registration form.</li>
+<li>Your car is declared on your registration (Section 11) and recorded by the admins before your first round.</li>
 <li>There is no per-round car selection and no car rotation. Changing cars to suit a track ("BoP-shopping") is not permitted.</li>
-<li>A driver who joins mid-season declares their one car before their debut round and is bound by the same rule from that round.</li>
+<li>A driver who joins mid-season picks their one car at registration and is bound by the same rule from their debut round.</li>
 <li>Racing a different GT3 car from the one you declared scores no points for that round, and the admins may move the driver to the back of the results for that round. Declare a change <strong>before</strong> a round only in exceptional circumstances and only with admin approval — approval is not guaranteed and never applies retroactively.</li>
 </ul>
 <p><em>SRO note: real GT America entries are GT3-homologated (SRO3) cars entered for the season; the one-car rule is the CSiRL equivalent.</em></p>
@@ -483,7 +230,7 @@ tr.off td{color:var(--steel)}
 <p><strong>Setups are open.</strong> You may run any setup the car allows in iRacing, and change it freely between and during sessions.</p>
 <p><em>SRO note: this follows real SRO practice — SRO does not lock setups. Real cars are homologated and levelled by SRO Balance of Performance (BoP); in CSiRL, iRacing's built-in GT3 BoP does that job. CSiRL does not apply additional BoP, ballast or power adjustments to any car.</em></p>
 <h3>5.4 Session settings (standard for every round)</h3>
-<div class="tblwrap"><table>
+<table>
 <thead>
 <tr>
 <th>Setting</th>
@@ -501,7 +248,7 @@ tr.off td{color:var(--steel)}
 </tr>
 <tr>
 <td>Mandatory pit stop</td>
-<td>None (Sporting Code Article 5)</td>
+<td>None (Section 19)</td>
 </tr>
 <tr>
 <td>Fast repairs</td>
@@ -513,11 +260,11 @@ tr.off td{color:var(--steel)}
 </tr>
 <tr>
 <td>Qualifying format</td>
-<td>Open qualifying (Sporting Code Article 5)</td>
+<td>Open qualifying (Section 15)</td>
 </tr>
 <tr>
 <td>Incident limits</td>
-<td>18x drive-through / 30x disqualification, automatic (Sporting Code Article 7)</td>
+<td>18x drive-through / 30x disqualification, automatic (Section 20)</td>
 </tr>
 <tr>
 <td>Driving aids</td>
@@ -528,15 +275,8 @@ tr.off td{color:var(--steel)}
 <td>iRacing Network Quality Rule enforced</td>
 </tr>
 </tbody>
-</table></div>
-      </div>
-    </article>
-
-    <article class="code" id="sec-6">
-      <button class="art-head" type="button" aria-expanded="true">
-        <span class="art-num">6</span><span class="art-title">Points</span><span class="art-chev">▾</span>
-      </button>
-      <div class="art-body">
+</table>
+<h2>6. Points</h2>
 <p>Championship points use <strong>CSiRL Points System</strong> — the league's own points system, the same system as CSiRL's other series — <strong>not</strong> the real series' SRO scale. This is a deliberate departure from real GT America, made Nov 26, 2026. Standings are managed and published by CSiRL from the official iRacing results.</p>
 <h3>6.1 Race points — the turnout scale</h3>
 <p>Points scale with turnout. The winner scores <strong>N points, where N is the number of drivers who started the race</strong>; 2nd scores N−1, 3rd scores N−2, and so on down to <strong>1 point for the last classified finisher</strong>.</p>
@@ -560,14 +300,7 @@ tr.off td{color:var(--steel)}
 <p>Each driver's <strong>worst round is dropped</strong> from their championship total, as in the CSiRL Points System championship rule. A missed round scores 0 and is normally the round dropped. The same dropped round is dropped from the driver's contribution to their team's total (Section 8.4).</p>
 <h3>6.5 Ties</h3>
 <p>If drivers are tied on points at the end of the season, the tie is broken by countback: most race wins (overall, or class wins for a class championship), then most second places, then thirds, and so on. If still tied, the better result at the final round decides.</p>
-      </div>
-    </article>
-
-    <article class="code" id="sec-7">
-      <button class="art-head" type="button" aria-expanded="true">
-        <span class="art-num">7</span><span class="art-title">Championships &amp; class lock</span><span class="art-chev">▾</span>
-      </button>
-      <div class="art-body">
+<h2>7. Championships &amp; class lock</h2>
 <h3>7.1 The championships</h3>
 <ul>
 <li><strong>Overall Drivers' Championship</strong> — every driver, on overall race points.</li>
@@ -578,20 +311,13 @@ tr.off td{color:var(--steel)}
 <ul>
 <li>Your class for this championship <strong>locks at your first round of the season</strong> — Round 1 for most drivers, or your debut round if you join mid-season — using your CSiRL Driver Rating <strong>at that moment</strong>.</li>
 <li>Your locked class <strong>does not move for the rest of the season</strong>, even if your live league rating goes up or down.</li>
-<li>Your <strong>live league rating keeps updating normally</strong> all season (Sporting Code Article 4) and still governs your badge and your rating in every other CSiRL series. The lock applies to this championship only.</li>
+<li>Your <strong>live league rating keeps updating normally</strong> all season (Section 13) and still governs your badge and your rating in every other CSiRL series. The lock applies to this championship only.</li>
 <li>Everyone <strong>re-locks fresh at Round 1 of the next season</strong>.</li>
-<li><strong>Admin review:</strong> the admins may correct a locked class only where the lock was based on a clearly wrong or voided Provisional seed (Sporting Code Article 4), and only <strong>before Round 2</strong>. After Round 2, locked classes are final for the season, no exceptions.</li>
+<li><strong>Admin review:</strong> the admins may correct a locked class only where the lock was based on a clearly wrong or voided Provisional seed (Section 13.3), and only <strong>before Round 2</strong>. After Round 2, locked classes are final for the season, no exceptions.</li>
 </ul>
 <h3>7.3 Why classes are locked</h3>
 <p>A floating class would let a driver change championship mid-season because a Provisional seed expired or one bad race moved a live score — not because their pace changed. Locked classes mean a class championship is won against the drivers who were in that class when the season started, exactly as in real categorised racing.</p>
-      </div>
-    </article>
-
-    <article class="code" id="sec-8">
-      <button class="art-head" type="button" aria-expanded="true">
-        <span class="art-num">8</span><span class="art-title">Teams' Championship</span><span class="art-chev">▾</span>
-      </button>
-      <div class="art-body">
+<h2>8. Teams' Championship</h2>
 <p>Alongside the Drivers' Championship, CSiRL GT America runs a <strong>Teams' Championship</strong> (Mike's call, Dec 6, 2026). The founding teams are <strong>Overtime Racing</strong> and <strong>Sin City Racing</strong>.</p>
 <h3>8.1 What a team is</h3>
 <ul>
@@ -601,7 +327,7 @@ tr.off td{color:var(--steel)}
 </ul>
 <h3>8.2 Team scoring</h3>
 <ul>
-<li>A team's score for a round is the <strong>sum of its top 3 drivers' points for that round</strong> — race points and bonus points as scored under Section 6. Only the top 3 score for the team; every other team driver's points count only toward their own Drivers' Championship.</li>
+<li>A team's score for a round is the <strong>sum of its top 2 drivers' points for that round</strong> — race points and bonus points as scored under Section 6. Only the top 2 score for the team; every other team driver's points count only toward their own Drivers' Championship.</li>
 <li>If fewer than three of a team's drivers start a round, the team's score is the sum of the points of those who did start. If none start, the team scores 0 for the round.</li>
 <li>Team standings are published alongside the drivers' standings after every round.</li>
 </ul>
@@ -615,16 +341,9 @@ tr.off td{color:var(--steel)}
 <p>The drop round (6.4) flows into team totals the same way it flows into a driver's own total: <strong>a driver's dropped round is dropped from their contribution to their team.</strong> A team's championship total is the sum of its per-round scores with each scoring driver's dropped round removed on the same basis — no team keeps points from a round its driver dropped, and no driver drops a different round for team purposes than for their own championship.</p>
 <h3>8.5 Team awards</h3>
 <p>The winning team is recognised as <strong>Teams' Champion</strong> at the end of the season (Section 9).</p>
-      </div>
-    </article>
-
-    <article class="code" id="sec-9">
-      <button class="art-head" type="button" aria-expanded="true">
-        <span class="art-num">9</span><span class="art-title">Trophies &amp; awards</span><span class="art-chev">▾</span>
-      </button>
-      <div class="art-body">
+<h2>9. Trophies &amp; awards</h2>
 <p>Physical trophies are awarded after the final round, for the season as a whole. There are no per-round trophies. <strong>Physical trophies go to the Overall podium only; the Teams' Championship carries a $100 Amazon gift-card prize split among the winning team's drivers</strong> (Mike's call, Dec 18, 2026).</p>
-<div class="tblwrap"><table>
+<table>
 <thead>
 <tr>
 <th>Award</th>
@@ -653,21 +372,14 @@ tr.off td{color:var(--steel)}
 <td>Winning team (Section 8) receives a <strong>$100 Amazon gift card, divided equally among the drivers on the team</strong> (no physical trophy)</td>
 </tr>
 </tbody>
-</table></div>
+</table>
 <p>9.1 The Overall Champion also keeps their class result — overall and class are separate championships and a driver can win both.</p>
 <p>9.2 Trophy details (design, ordering and shipping to winners) are arranged by the admins after the final round and announced in Discord. Champions are responsible for providing a shipping address when asked; unclaimed trophies cannot be re-shipped indefinitely — claim yours promptly.</p>
-      </div>
-    </article>
-
-    <article class="code" id="sec-10">
-      <button class="art-head" type="button" aria-expanded="true">
-        <span class="art-num">10</span><span class="art-title">Registration, how to join &amp; the entry list</span><span class="art-chev">▾</span>
-      </button>
-      <div class="art-body">
+<h2>10. Registration, how to join &amp; the entry list</h2>
 <h3>10.1 How to join — all three steps are required</h3>
 <ol>
 <li><strong>Join the Discord:</strong> discord.gg/d52ma2HQVB — Discord is mandatory; no Discord, no grid.</li>
-<li><strong>Complete the CSiRL driver registration form</strong> and select <strong>GT America</strong> and give your iRacing name exactly as it appears in iRacing.</li>
+<li><strong>Complete the CSiRL driver registration form</strong> and select <strong>GT America</strong>, declaring your <strong>one GT3 car</strong> for the season and your iRacing name exactly as it appears in iRacing.</li>
 <li><strong>Join the league in iRacing — League ID 11685.</strong> If you are not yet a league member, an invite is sent after your registration is processed, using the iRacing customer ID on your form — accept it before your first round.</li>
 </ol>
 <p>Registration for Season 1 <strong>opens February 1, 2027</strong>, and <strong>stays open all season</strong>. Mid-season joiners are welcome: your car (5.2) and your class (7.2) both lock at your debut round.</p>
@@ -688,14 +400,8 @@ tr.off td{color:var(--steel)}
 <li>Opting out of a round carries no penalty beyond scoring 0 for a round you did not start — but all rounds count (6.4), so opt out only when you have to.</li>
 <li>A driver who has not registered (10.1) is not on the entry list and may not race, even if they are in the lobby.</li>
 </ul>
-      </div>
-    </article>
-
-    <article class="code" id="sec-code">
-      <button class="art-head" type="button" aria-expanded="true">
-        <span class="art-num">★</span><span class="art-title">The Sporting Code Governs</span><span class="art-chev">▾</span>
-      </button>
-      <div class="art-body">
+<hr /><hr />
+<h1>THE SPORTING CODE GOVERNS</h1>
 <p>Conduct, stewarding, penalty points, protests and eligibility for this series are governed by the league-wide <strong>CSiRL Sporting Code</strong> — the same Code that governs Overtake Tuesdays. Read it here: <a href="https://csirl-racing.github.io/csirl-sporting-code/"><strong>csirl-racing.github.io/csirl-sporting-code</strong></a> (searchable, with a penalty lookup and points calculator; also in the locked #sporting-code Discord channel).</p>
 <h2>The short version</h2>
 <ul>
@@ -705,95 +411,11 @@ tr.off td{color:var(--steel)}
 <li><strong>Incident limits:</strong> 18x drive-through, 30x DQ (Sporting Code Article 7).</li>
 <li><strong>Weather:</strong> realistic weather (iRacing realistic mode) for all rounds — every CSiRL series, every session.</li>
 </ul>
-      </div>
-    </article>
-
-  </main>
-</div>
-
-<footer>
-  <div class="fbig">One league. <em>One code.</em></div>
-  <p><em>CSiRL GT America — Series Guide, <strong>v3.1, Dec 24, 2026</strong> (annex edition: the embedded Sporting Code was removed when the league-wide CSiRL Sporting Code v1.0 took effect Dec 24, 2026; scoring renamed to the CSiRL Points System; the 30x DQ now keeps the 1-point turnout floor per the Code. v3.0, Dec 17, 2026, was the current-format rework approved by Mike Fagone). Where this guide and the Sporting Code disagree, the Code governs.</em></p>
+<hr />
+<p><em>CSiRL GT America — Series Guide, <strong>v3.1, Dec 24, 2026</strong> (annex edition: the embedded Sporting Code was removed when the league-wide CSiRL Sporting Code v1.0 took effect Dec 24, 2026; scoring renamed to the CSiRL Points System; the 30x DQ now keeps the 1-point turnout floor per the Code. v3.0, Dec 17, 2026, was the current-format rework approved by Mike Fagone). Where this guide and the Sporting Code disagree, the Code governs.</em></p>
 <p><em>Championship Sportscar iRacing League (CSiRL) — not affiliated with SRO Motorsports Group or SRO America. "GT America" is used descriptively for a fan-run sim racing series modelled on the real championship.</em></p>
-  
-  <p>This guide is an annex to the <a href="https://csirl-racing.github.io/csirl-sporting-code/">CSiRL Sporting Code</a>. Where this guide and the Code disagree, the Code governs.</p>
-</footer>
-
-<script>
-/* ============ Collapsible sections ============ */
-document.querySelectorAll("article.code .art-head").forEach(function(head){
-  head.addEventListener("click",function(){
-    var art=head.parentElement, closed=art.classList.toggle("closed");
-    head.setAttribute("aria-expanded", String(!closed));
-  });
-});
-document.getElementById("expandAll").addEventListener("click",function(){
-  document.querySelectorAll("article.code").forEach(function(a){a.classList.remove("closed");});
-});
-document.getElementById("collapseAll").addEventListener("click",function(){
-  document.querySelectorAll("article.code").forEach(function(a){a.classList.add("closed");});
-});
-
-/* ============ Live search: filter + highlight ============ */
-(function(){
-  var input=document.getElementById("search"), count=document.getElementById("searchCount"),
-      noResult=document.getElementById("noResult"),
-      articles=Array.prototype.slice.call(document.querySelectorAll("article.code")),
-      tocLinks={};
-  document.querySelectorAll("#tocList a").forEach(function(a){ tocLinks[a.getAttribute("href").slice(1)]=a; });
-  articles.forEach(function(a){ a.querySelector(".art-body").dataset.orig=a.querySelector(".art-body").innerHTML; });
-
-  function highlight(el,q){
-    var walker=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,null), nodes=[];
-    while(walker.nextNode()) nodes.push(walker.currentNode);
-    nodes.forEach(function(node){
-      var text=node.nodeValue, lower=text.toLowerCase(), idx=lower.indexOf(q);
-      if(idx===-1) return;
-      var frag=document.createDocumentFragment(), rest=text;
-      while(idx!==-1){
-        frag.appendChild(document.createTextNode(rest.slice(0,idx)));
-        var m=document.createElement("mark");
-        m.textContent=rest.slice(idx,idx+q.length);
-        frag.appendChild(m);
-        rest=rest.slice(idx+q.length);
-        idx=rest.toLowerCase().indexOf(q);
-      }
-      frag.appendChild(document.createTextNode(rest));
-      node.parentNode.replaceChild(frag,node);
-    });
-  }
-  function run(){
-    var q=input.value.trim().toLowerCase(), shown=0;
-    articles.forEach(function(a){
-      var body=a.querySelector(".art-body");
-      body.innerHTML=body.dataset.orig;
-      if(!q){ a.style.display=""; shown++; if(tocLinks[a.id])tocLinks[a.id].classList.remove("dim"); return; }
-      var hit=a.textContent.toLowerCase().indexOf(q)!==-1;
-      a.style.display=hit?"":"none";
-      if(tocLinks[a.id])tocLinks[a.id].classList.toggle("dim",!hit);
-      if(hit){ shown++; a.classList.remove("closed"); highlight(body,q); }
-    });
-    noResult.style.display=(q&&shown===0)?"block":"none";
-    count.textContent=q? shown+" section"+(shown===1?"":"s")+" match" : "";
-  }
-  input.addEventListener("input",run);
-})();
-
-/* ============ Scrollspy ============ */
-(function(){
-  var links={};
-  document.querySelectorAll("#tocList a").forEach(function(a){ links[a.getAttribute("href").slice(1)]=a; });
-  var targets=Object.keys(links).map(function(id){return document.getElementById(id);}).filter(Boolean);
-  var obs=new IntersectionObserver(function(entries){
-    entries.forEach(function(e){
-      if(e.isIntersecting){
-        Object.keys(links).forEach(function(k){links[k].classList.remove("active");});
-        if(links[e.target.id]) links[e.target.id].classList.add("active");
-      }
-    });
-  },{rootMargin:"-20% 0px -70% 0px"});
-  targets.forEach(function(t){obs.observe(t);});
-})();
-</script>
+  </section>
+  <div class="foot">CSiRL GT America — broadcast build</div>
+</div>
 </body>
 </html>
